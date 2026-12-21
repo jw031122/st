@@ -5,9 +5,13 @@
  *
  * font: see http://freedesktop.org/software/fontconfig/fontconfig-user.html
  */
-static char *font = "Liberation Mono:pixelsize=12:antialias=true:autohint=true";
+static char *font = "Hack Nerd Font Mono:style=Regular:size=11:antialias=true:autohint=true";
 /* Spare fonts */
 static char *font2[] = {
+	"Noto Color Emoji:style=Regular:size=11:antialias=true:autohint=true",
+	"Noto Sans Mono CJK KR:style=Regular:size=11:antialias=true:autohint=true",
+	"Noto Sans Mono CJK JP:style=Regular:size=11:antialias=true:autohint=true",
+	"JuliaMono:style=Regular:size=11:antialias=true:autohint=true",
 /*	"Inconsolata for Powerline:pixelsize=12:antialias=true:autohint=true", */
 /*	"Hack Nerd Font Mono:pixelsize=11:antialias=true:autohint=true", */
 };
